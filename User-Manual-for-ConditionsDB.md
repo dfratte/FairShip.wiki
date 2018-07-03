@@ -1,6 +1,6 @@
 # TU/e ConditionsDB for FairShip
 
-The SHiP Experiment is a new general-purpose beam dump facility at the SPS to search for hidden particles as predicted by a very large number of recently elaborated models of Hidden Sectors which are capable of accommodating dark matter, neutrino oscillations, and the origin of the full baryon asymmetry in the Universe. Specifically, the experiment is aimed at searching for very weakly interacting long lived particles including Heavy Neutral Leptons - right-handed partners of the active neutrinos, vector, scalar, axion portals to the Hidden Sector, and light supersymmetric particles - sgoldstinos, etc.The high intensity of the SPS and in particular the large production of charm mesons and photons with the 400 GeV beam allow accessing a wide variety of light long-lived exotic particles of such models and of SUSY. Moreover, the facility is ideally suited to study the interactions of tau neutrinos.
+The SHiP Experiment is a new general-purpose beam dump facility at the SPS to search for hidden particles as predicted by a very large number of recently elaborated models of Hidden Sectors which are capable of accommodating dark matter, neutrino oscillations, and the origin of the full baryon asymmetry in the Universe. Specifically, the experiment is aimed at searching for very weakly interacting long lived particles including Heavy Neutral Leptons - right-handed partners of the active neutrinos, vector, scalar, axion portals to the Hidden Sector, and light supersymmetric particles - sgoldstinos, etc. The high intensity of the SPS and in particular the large production of charm mesons and photons with the 400 GeV beam allow accessing a wide variety of light long-lived exotic particles of such models and of SUSY. Moreover, the facility is ideally suited to study the interactions of tau neutrinos.
 
 # User Manual
 
@@ -22,8 +22,7 @@ Run the following commands in a terminal to prepare the environment:
   $ . ./venv/bin/activate
   $ pip install -r resources/requirements.txt
   ```
-  
-  If you need to fill the database with dummy data, use the following
+  Database can be filled with dummy data, by running the following command
   ```bash
   $ python fill_data.py
   ```
@@ -122,7 +121,7 @@ $ git apply tue_conditions/resources/ShipReco.patch
 ```
 
 ## 4. Running tests with coverage tool
-Coverage tool is used to provide insight on the percentage of code covered by unittests.
+Coverage tool is used to provide insight into the percentage of code covered by unittests.
 
 The following command should be run inside tue_conditionsDb folder:
 ```bash
